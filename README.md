@@ -10,9 +10,9 @@ The initial role check worked as configured. Both test users had the manager rol
 
 | Lab check | Observed result | Evidence in my Week 7 report |
 | --- | --- | --- |
-| Finance manager and HR manager both held the original manager role | Both could read the finance report | Figures 10–11 |
+| Finance manager and HR manager both held the original manager role | Both could read the finance report | Figures 10-11 |
 | Finance manager met the role, department, clearance and time conditions | Report returned | Figure 49 |
-| HR manager had high clearance, or a Finance user had low clearance | Each was denied under the revised policy | Figures 50–54 |
+| HR manager had high clearance, or a Finance user had low clearance | Each was denied under the revised policy | Figures 50-54 |
 
 ## Why the eligible user was denied
 
@@ -22,7 +22,7 @@ The API expected `protected-api` in the access token’s audience claim (`aud`).
 | --- | --- |
 | Figure 55 | The request failed audience validation. |
 | Figure 56 | The backend expected the audience `protected-api`. |
-| Figures 57–58 | I registered the API as a Keycloak client and added an audience mapper for the web client, `week7app`. |
+| Figures 57-58 | I registered the API as a Keycloak client and added an audience mapper for the web client, `week7app`. |
 | Figure 59 | A newly issued access token included `protected-api`, and the eligible user could retrieve the finance report. |
 
 The useful comparison was between two requests from an eligible user. The failed request and the successful retest differed in the token’s audience. Granting the user more roles would have addressed the wrong check. I could explain the configuration change and verify that it fixed the original failure.
